@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>入会申请 · PoorBuddy 本地演示</title>
+<link rel="stylesheet" href="./base.css">
+<script type="module" src="./apply.js"></script>
+</head><body><a href="#content" class="skip">跳到正文</a>
+<header><div class="bar"><a class="brand" href="./"><svg aria-hidden="true" class="egg" viewBox="0 0 24 19">
+<path fill="currentColor" d="M9 0h7v1h3v2h2v4h2v2h1v5h-2v2h-4v1h-5v1H6v-1H3v-2H1v-2H0V8h2V6h3V4h2V2h2z"/>
+<path fill="#fffdf2" d="M10 2h6v1h2v1h1v4h2v2h1v3h-2v1h-3v1h-5v1H6v-1H4v-2H2V9h2V8h2V6h2V4h2z"/>
+<path fill="#ffb900" d="M10 5h5v1h1v2h1v3h-2v1H9v-1H8V8h1V6h1z"/><path fill="white" d="M10 7h2v2h-2z"/>
+</svg>PoorBuddy</a><span class="lab">本地演示</span>
+<a class="home" href="./">返回首页</a></div>
+<nav aria-label="切换演示身份"><a href="./apply.html" aria-current="page">我的申请</a><a href="./review.html">人工审核</a><a href="./people.html">公开资料</a></nav></header>
+<main tabindex="-1" id="content">
+
+<div id="notice" role="status" tabindex="-1">正在读取本地样例…</div>
+<div id="loadError" hidden><h1>无法读取申请</h1><p role="alert">请检查本地服务，再试一次。当前无法确认申请状态。</p><button id="retry">重新读取</button></div>
+<section hidden id="entry">
+<div class="line"><h1 tabindex="-1">入会申请</h1><button type="button" id="sample">填入虚构样例</button></div>
+<p>这里模拟登录后的申请表。仅在本机保存，需人工审核通过后才出现在演示公开页。</p>
+<form id="application" autocomplete="off" novalidate>
+<div class="columns">
+<div><label for="display_name">公开昵称</label><input name="display_name" id="display_name" maxlength="40" required aria-describedby="nameHelp"><small id="nameHelp">可以用笔名，最多 40 字。</small></div>
+<div><label for="direction">AI 研究方向</label><input name="direction" id="direction" maxlength="120" placeholder="例如，推理优化、强化学习" required></div>
+</div>
+<label for="contribution">本人贡献</label>
+<small id="workHelp">你具体解决了什么问题？用了什么方法，结果如何？</small>
+<textarea id="contribution" name="contribution" rows="4" required maxlength="1500" aria-describedby="workHelp"></textarea>
+<fieldset><legend>成果材料</legend>
+<p>以下两项至少填一项。没有公开仓库，直接写项目说明即可。</p>
+<label for="links">成果链接 <span>通过后公开</span></label>
+<small id="linkHelp">每行一个 HTTPS 网址，最多 8 条。支持 GitHub、Hugging Face、论文和项目链接。Google Scholar 主页仅作论文线索，不用于登录或认证。</small>
+<textarea id="links" name="links" rows="3" maxlength="8200" placeholder="https://" spellcheck="false" aria-describedby="linkHelp"></textarea>
+<label for="project_note">项目说明 <span>仅本人和审核员可见</span></label>
+<small id="privateHelp">可描述背景、实验和结果。请勿粘贴客户数据、访问密钥或保密内容。</small>
+<textarea id="project_note" name="project_note" rows="4" maxlength="3000" spellcheck="false" aria-describedby="privateHelp"></textarea>
+</fieldset>
+<details id="preview"><summary>预览审核通过后公开的内容</summary><div id="projection"></div></details>
+<label class="consent"><input type="checkbox" id="consent" required name="consent">我同意审核通过后在本地演示中公开昵称、研究方向、本人贡献和成果链接。</label>
+<p role="alert" id="problem" tabindex="-1"></p>
+<div class="actions"><button class="primary" id="submit">提交本地申请</button><button hidden type="button" id="recheck">核对申请状态</button></div>
+</form></section>
+<section id="result" hidden></section>
+<div id="resetArea" hidden><button id="reset" class="plain">清空本地演示数据</button></div>
+<dialog id="resetDialog" aria-labelledby="resetTitle" aria-describedby="resetText"><h2 id="resetTitle">重新开始演示？</h2>
+<p id="resetText">将清除本机样例的申请、审核记录和公开资料，影响当前演示的所有标签页。不会操作正式站。</p>
+<div class="actions"><button id="keep" autofocus>取消</button><button id="erase" class="danger">清空样例</button></div></dialog>
+</main>
+<footer>仅供本机测试，不连接正式站。请勿输入真实资料。</footer>
+</body></html>

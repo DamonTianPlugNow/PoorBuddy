@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://project.invalid; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>入会审核 · PoorBuddy</title>
+<link rel="stylesheet" href="./review.css">
+<script type="module" src="./review.js"></script>
+</head>
+<body>
+<header><div><strong>PoorBuddy</strong><span> / </span>入会审核</div><button id="logout" hidden>退出登录</button></header>
+<main>
+<section id="login">
+<h1>审核员登录</h1>
+<p>仅限获授权的审核员。登录后先检查权限，不自动读取申请。</p>
+<button class="primary" id="github" disabled>使用 GitHub 登录</button>
+</section>
+<p id="notice" role="status">审核端未启用。没有连接到申请数据库。</p>
+<section id="panel" hidden>
+<h1>待审核申请</h1>
+<p>只核对研究方向、本人贡献和成果。项目说明可替代公开仓库。请勿根据身份、收入等敏感信息判断。</p>
+<div class="actions"><button id="load">加载待审申请</button><button id="clear" hidden>清空当前视图</button></div>
+<div id="queue" role="region" aria-label="待审列表"></div>
+</section>
+</main>
+<dialog id="confirm" aria-labelledby="action" aria-describedby="subject effect basis">
+<h2 id="action"></h2><p id="subject"></p><p id="effect"></p><p id="basis"></p>
+<div class="actions"><button id="cancel" autofocus>取消</button><button id="commit">确认</button></div>
+</dialog>
+</body></html>

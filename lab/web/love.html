@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>认识技术男 · PoorBuddy 本地演示</title>
+<link rel="stylesheet" href="./base.css">
+<script type="module" src="./concepts.js"></script>
+</head><body><a href="#content" class="skip">跳到正文</a>
+<header><div class="bar"><a class="brand" href="./"><svg aria-hidden="true" class="egg" viewBox="0 0 24 19">
+<path fill="currentColor" d="M9 0h7v1h3v2h2v4h2v2h1v5h-2v2h-4v1h-5v1H6v-1H3v-2H1v-2H0V8h2V6h3V4h2V2h2z"/>
+<path fill="#fffdf2" d="M10 2h6v1h2v1h1v4h2v2h1v3h-2v1h-3v1h-5v1H6v-1H4v-2H2V9h2V8h2V6h2V4h2z"/>
+<path fill="#ffb900" d="M10 5h5v1h1v2h1v3h-2v1H9v-1H8V8h1V6h1z"/><path fill="white" d="M10 7h2v2h-2z"/>
+</svg>PoorBuddy</a><span class="lab">本地演示</span>
+<a class="home" href="./">返回首页</a></div>
+<nav aria-label="概念预览"><a href="./work.html">合作与招聘</a><a href="./love.html" aria-current="page">认识技术男</a></nav></header>
+<main tabindex="-1" id="content">
+
+<p class="prototype">本地预览 · 没有真人，也不会发送消息</p>
+<h1>先聊点工作以外的事。</h1>
+<p>试试用一个小问题认识技术男。挑个话题，再选一句你愿意接着聊的回答。</p>
+<fieldset class="choices switches"><legend>今天想聊什么？</legend>
+<label><input type="radio" name="topic" value="day" checked>下班之后</label>
+<label><input type="radio" name="topic" value="curious">好奇心</label>
+<label><input type="radio" name="topic" value="walk">周末散步</label></fieldset>
+<section id="example" aria-label="虚构对话练习">
+<div class="slip"><div class="line"><span id="number"></span><span id="stamp" aria-hidden="true"></span></div>
+<blockquote id="prompt" aria-live="polite"></blockquote>
+<button id="next" class="plain">换个问题 ↻</button></div>
+<fieldset class="choices responses"><legend>选一句虚构回答</legend>
+<label><input type="radio" name="answer" value="0"><span id="first"></span></label>
+<label><input type="radio" name="answer" value="1"><span id="second"></span></label></fieldset>
+<div role="status" id="follow"></div>
+</section>
+<details><summary>谁能看到我的选择？</summary><p>选择只在当前页面显示，不上传、不匹配。入会申请中的研究资料不会用于这个预览。</p></details>
+</main>
+<footer>仅供本机测试，不连接正式站。请勿输入真实资料。</footer>
+</body></html>

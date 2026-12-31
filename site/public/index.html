@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Hungry — 穷哥们俱乐部</title>
+<link rel="stylesheet" href="./home.css">
+<svg width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="egg" viewBox="0 0 24 19">
+<path fill="currentColor" d="M9 0h7v1h3v2h2v4h2v2h1v5h-2v2h-4v1h-5v1H6v-1H3v-2H1v-2H0V8h2V6h3V4h2V2h2z"/>
+<path fill="#fffdf2" d="M10 2h6v1h2v1h1v4h2v2h1v3h-2v1h-3v1h-5v1H6v-1H4v-2H2V9h2V8h2V6h2V4h2z"/>
+<path fill="#ffb900" d="M10 5h5v1h1v2h1v3h-2v1H9v-1H8V8h1V6h1z"/><path fill="white" d="M10 7h2v2h-2z"/>
+</symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8" stroke="currentColor" fill="none" stroke-width="2.4"/></symbol>
+</svg>
+<header id="top">
+<canvas aria-hidden="true"></canvas>
+<nav><span class="brand"><svg class="egg"><use href="#egg"/></svg>穷哥们俱乐部</span><div class="actions">
+<button id="apply" type="button">我是穷哥们</button>
+<button type="button">我要捞穷哥们</button>
+<button type="button">我爱穷哥们</button>
+</div></nav>
+<h1 aria-label="Still Hungry">
+<svg aria-hidden="true" viewBox="0 0 610 98" preserveAspectRatio="none"><g class="desktop"><text x="0" y="74" textLength="600" lengthAdjust="spacingAndGlyphs">Still Hungry</text></g>
+<g class="mobile" transform="scale(1 .49)"><text x="123" y="74" textLength="354" lengthAdjust="spacingAndGlyphs">Still</text><text x="0" y="173" textLength="600" lengthAdjust="spacingAndGlyphs">Hungry</text></g></svg>
+</h1>
+</header>
+<main id="about">
+<canvas id="lawn" aria-hidden="true"></canvas>
+<div class="ticket">
+<svg class="paper" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#ffda4a" d="M0 0H760V360H0Z" clip-path="url(#outline)"/>
+<clipPath id="outline"><path id="edge" d="M0 30H15V15H30V0H740V12H750V22H770V12H780V0H970V15H985V30H1000V330H985V345H970V360H780V348H770V338H750V348H740V360H30V345H15V330H0Z"/></clipPath>
+<path fill="#fffdf2" d="M759 0H1000V360H759Z" clip-path="url(#outline)"/>
+<g stroke="currentColor" fill="none"><use href="#edge" stroke-width="5"/><path d="M760 26V334" stroke-width="3" stroke-dasharray="10 9"/></g>
+</svg>
+<div class="copy">
+<h2>懂 AI，<span>缺饭票。</span></h2>
+<p>有付费项目或岗位，<span>来捞个哥们。真爱也行。</span></p>
+</div>
+<div class="stub" aria-hidden="true">
+<svg class="rice" viewBox="0 0 68 58" aria-hidden="true">
+<!-- A bowl of rice wearing the club member's glasses -->
+<path fill="#14151b" d="M5 31h3v-6h4v-4h5v-3h7v-2h12v2h6v2h5L59 4h4v4L50 23h2L65 12h3v4L54 28v3h4v7h-3v5h-4v4h-5v3h-6v5H20v-5h-6v-3H9v-4H6v-5H3v-7z"/>
+<path fill="#ffc12b" d="M11 34h44v3h-3v5h-4v3h-5v3H17v-3h-5v-3H9v-5H6v-3zM23 51h14v2H23z"/>
+<path fill="#ef8624" d="M6 34h7v6h4v4h7v4h-7v-3h-5v-3H9v-5H6z"/>
+<path fill="white" d="M8 31v-4h7v-4h4v-2h7v-2h8v2h7v2h5v3h5v5z"/>
+<path fill="#cdd7e4" d="M8 31v-4h7v-4h4v5h-4v3zm15-7h3v2h-3zm19 3h3v2h-3z"/>
+<path fill="#14151b" d="M16 30h12v3h5v-3h12v10H33v-5h-5v5H16zM28 42h5v2h-5z"/>
+<path fill="white" d="M18 32h8v6h-8zm17 0h8v6h-8z"/>
+<path fill="#14151b" d="M22 33h3v5h-3zm17 0h3v5h-3z"/>
+<path fill="#ff5259" d="M23 2h2V0h5v2h2V0h5v2h2v5h-2v2h-2v2h-2v2h-4v-2h-2V9h-2V7h-2z"/>
+<path fill="white" d="M25 2h3v2h-3z"/>
+</svg>
+<div class="code"></div>
+</div>
+</div>
+</main>
+<footer><span class="brand"><svg class="egg"><use href="#egg"/></svg>穷哥们俱乐部</span><a href="#top">回到顶部<svg class="arrow" viewBox="0 0 24 24"><use href="#down"/></svg></a></footer>
+<script src="./home.js"></script>
+</html>

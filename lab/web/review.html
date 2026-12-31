@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>人工审核 · PoorBuddy 本地演示</title>
+<link rel="stylesheet" href="./base.css">
+<script type="module" src="./review.js"></script>
+</head><body><a href="#content" class="skip">跳到正文</a>
+<header><div class="bar"><a class="brand" href="./"><svg aria-hidden="true" class="egg" viewBox="0 0 24 19">
+<path fill="currentColor" d="M9 0h7v1h3v2h2v4h2v2h1v5h-2v2h-4v1h-5v1H6v-1H3v-2H1v-2H0V8h2V6h3V4h2V2h2z"/>
+<path fill="#fffdf2" d="M10 2h6v1h2v1h1v4h2v2h1v3h-2v1h-3v1h-5v1H6v-1H4v-2H2V9h2V8h2V6h2V4h2z"/>
+<path fill="#ffb900" d="M10 5h5v1h1v2h1v3h-2v1H9v-1H8V8h1V6h1z"/><path fill="white" d="M10 7h2v2h-2z"/>
+</svg>PoorBuddy</a><span class="lab">本地演示</span>
+<a class="home" href="./">返回首页</a></div>
+<nav aria-label="切换演示身份"><a href="./apply.html">我的申请</a><a href="./review.html" aria-current="page">人工审核</a><a href="./people.html">公开资料</a></nav></header>
+<main tabindex="-1" id="content">
+
+<h1>待审核申请</h1>
+<p>模拟审核员视角。只核对 AI 研发方向、本人贡献与成果。项目说明可替代公开仓库，不按身份、收入等敏感信息判断。</p>
+<div class="actions"><button id="load" class="primary">加载待审申请</button><button id="clear" hidden>清空当前视图</button></div>
+<p id="notice" role="status" tabindex="-1"></p>
+<div id="queue" aria-label="待审列表" role="region"></div>
+<dialog id="confirm" aria-labelledby="action" aria-describedby="subject effect basis">
+<h2 id="action"></h2><p id="subject"></p><p id="effect"></p><p id="basis"></p>
+<div class="actions"><button id="cancel" autofocus>取消</button><button id="commit">确认</button></div></dialog>
+</main>
+<footer>仅供本机测试，不连接正式站。请勿输入真实资料。</footer>
+</body></html>
